@@ -1,0 +1,84 @@
+# build output
+/target/
+
+# incremental compilation cache & fingerprints
+**/incremental/
+**/.fingerprint/
+
+# compiled rlibs, dylibs, executables produced by non-Cargo builds
+*.rlib
+*.so
+*.dylib
+*.dll
+*.exe
+
+# Cargo registry / git checkout cache (обычно в $CARGO_HOME; на CI может быть локально)
+.cargo/
+
+# lockfile:
+# - для бинарных приложений обычно рекомендуется коммитить Cargo.lock (оставьте закомментированной строку)
+# - для библиотек часто НЕ коммитят Cargo.lock (раскомментируйте, если не хотите его в репо)
+#Cargo.lock
+
+# ----------------
+# VS Code
+# ----------------
+.vscode/
+# если хотите хранить некоторые настройки/launch конфиги в репо — разрешите конкретные файлы:
+# !.vscode/settings.json
+# !.vscode/launch.json
+
+# ----------------
+# IDEs / editors
+# ----------------
+.idea/
+*.sublime-workspace
+*.sublime-project
+.vim/
+*.swp
+*~ 
+*.tmp
+
+# ----------------
+# OS files
+# ----------------
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# ----------------
+# Logs, temporary files, cache
+# ----------------
+*.log
+*.tmp
+*.temp
+*.pid
+
+# ----------------
+# Testing / coverage
+# ----------------
+/coverage/
+/lcov-report/
+
+# ----------------
+# Secrets & env
+# ----------------
+.env
+.env.local
+*.pem
+*.key
+
+# ----------------
+# Optional: CI/build artifacts
+# ----------------
+/target/
+dist/
+build/
+
+# ----------------
+# Rust analyzer / tooling caches
+# ----------------
+.rustfmt.toml
+.rustfmt.d/
+.rustup/
+.rust-analyzer/
