@@ -1,0 +1,18 @@
+Checksum file
+File: .\test.bin
+Size: 9
+crc:
+  name: CRC-13-BBC
+  poly: 0x1CF5
+  width: 13
+  init: 0x0
+  xor_out: 0x0
+  value: 0x1C36
+
+parity_per_byte_hex:
+D300
+
+block_parity_hex (row,col pairs):
+D3080039
+
+# End of .ccs
